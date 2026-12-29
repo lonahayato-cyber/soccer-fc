@@ -1,2 +1,0 @@
-# soccer-fc
-Manager-mode
